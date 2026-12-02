@@ -5,8 +5,8 @@ const $=s=>document.getElementById(s);
 const L=(p,params='')=>'objevujte.html?embed&hide&p='+p+params, E=(p,s,params='')=>'index.html?embed&hide&p='+p+'&s='+s+params;
 const route=[
 ['I · Počet a množství','Co vlastně počítáme?','Přidejte pět částic. Změnila se hmotnost, počet, nebo obojí?',L(0,'&N=10'),'N je počet částic; při přidání stejných částic vzroste také hmotnost.'],
-['I · Počet a množství','Od kusů k balíčkům','Seskupte deset částic. Potom seskupte deset takových skupin.',L(1,'&power=0&n=1'),'Každá další úroveň násobí počet částic ve skupině deseti. Nₐ = 6,02214076 × 10²³ mol⁻¹.'],
-['I · Počet a množství','Miniúloha · tři moly','Kolik částic obsahují 3 mol He?',L(1,'&power=23&n=3'),'N = 3 Nₐ ≈ 1,807 × 10²⁴ částic.'],
+['I · Počet a množství','Jeden mol v laboratoři','Nastavte 1 mol vody, glukózy a soli. Co zůstává stejné?',L(1,'&kind=0&n=1'),'Jeden mol každé látky obsahuje stejný počet příslušných částic, ale má jinou hmotnost. Nₐ = 6,02214076 × 10²³ mol⁻¹.'],
+['I · Počet a množství','Miniúloha · tři moly','Kolik molekul obsahují 3 mol vody?',L(1,'&kind=0&n=3'),'N = 3 Nₐ ≈ 1,807 × 10²⁴ částic.'],
 ['I · Počet a množství','Úloha 1 · opačný směr','6,022045 × 10²⁹ atomů He: kolik molů?',E(0,0),'n = N/Nₐ ≈ 1,000 × 10⁶ mol.'],
 ['I · Počet a množství','Úloha 1 · jeden mol jako jednotka','Čím musíme vydělit počet atomů?',E(0,1),'Dělíme Avogadrovou konstantou, nikoli molární hmotností.'],
 ['I · Počet a množství','Úloha 1 · výsledek','Jaká je jednotka výsledku?',E(0,2),'n ≈ 1,000 × 10⁶ mol.'],
